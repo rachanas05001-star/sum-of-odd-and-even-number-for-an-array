@@ -15,3 +15,9 @@ int main()
      printf("even sum=%d",sum2);
     return 0;
 }
+
+output
+4
+1 2 3 4
+odd sum=4
+even sum=6
